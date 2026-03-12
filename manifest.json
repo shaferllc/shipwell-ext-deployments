@@ -1,0 +1,6 @@
+{
+  "id": "deployments",
+  "name": "Deployments",
+  "version": "1.0.0",
+  "description": "Manage deployment environments, trigger deploys, and view deployment history for team projects."
+}
